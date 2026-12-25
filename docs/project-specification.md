@@ -391,4 +391,4 @@ npm run check
 npm run demo
 ```
 
-`npm ci` installs the exact package versions; `npm run check` runs every check, the tests included; `npm run demo` plays thirteen scenarios on a fresh local chain. [README.md](../README.md) gives the details: requirements, the local node, the keeper and the web page.
+`npm ci` installs the exact package versions; `npm run check` runs every check, the tests included; `npm run demo` plays thirteen scenarios on a fresh local chain. [operating-guide.md](operating-guide.md) gives the details: requirements, the local node, the keeper and the web page.
