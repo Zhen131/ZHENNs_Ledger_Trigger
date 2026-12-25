@@ -26,7 +26,7 @@ The contracts `LedgerTrigger` and `FillReceipt` promise five things. [docs/contr
 | `scripts/`                    | The checks, the demo, the deployment and operation scripts, the confirmation gate and the network guard                                                                                  |
 | `scripts/cli/`                | The entry points that the `npm run` commands start                                                                                                                                       |
 | `web/`                        | The web page: its markup, styles and TypeScript, and a development page with a stand-in wallet; Vite builds it (`vite.config.ts`)                                                        |
-| `docs/`                       | The project specification, the demo script and their screenshots (`docs/img/`), the contract specification, the test matrix and the Sepolia guide                                        |
+| `docs/`                       | The operating guide, the project specification, the demo script and their screenshots (`docs/img/`), the contract specification, the test matrix and the Sepolia guide                   |
 | `hardhat.config.ts`           | Hardhat's configuration: the Solidity version and optimizer, the network guard and the `sepolia` network                                                                                 |
 
 ## Requirements
